@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MARIONOVA PARTNERS LIMITED</title>
+<style>
+
+@media (max-width: 768px) {
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav a {
+        display: block;
+        margin: 10px 5px;
+    }
+    section {
+        padding: 15px;
+    }
+    form {
+        width: 100% !important;
+        padding: 10px !important;
+    }
+    input, textarea {
+        font-size: 16px !important;
+    }
+    .team-member {
+        margin: 10px auto !important;
+        padding: 15px !important;
+    }
+    header h1 {
+        font-size: 24px;
+    }
+    header p {
+        font-size: 16px;
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.team-member {
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.team-member.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+</style>
+
+    <meta charset="UTF-8">
+    <title>MARIONOVA PARTNERS LIMITED</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: #333;
+        }
+        header {
+            background-color: #cc5500;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #e67300;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a.active {
+            text-decoration: underline;
+        }
+        section {
+            padding: 20px;
+            display: none;
+        }
+        section.active {
+            display: block;
+        }
+        footer {
+            background-color: #cc5500;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+        .section-title {
+            color: #cc5500;
+        }
+        #team h2 {
+            text-align: center;
+            color: #cc5500;
+        }
+        .team-member {
+            margin: 20px auto;
+            max-width: 600px;
+            border: 1px solid #e67300;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        .team-member h3 {
+            color: #cc5500;
+        }
+        .team-member h4 {
+            color: #e67300;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>MARIONOVA PARTNERS LIMITED</h1>
+        <p>Innovating with Purpose</p>
+    </header>
+    <nav>
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#team" class="nav-link">Team</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <section id="home" class="active">
+        <h2 class="section-title">Home</h2>
+        <p>Welcome to MARIONOVA PARTNERS LIMITED. We are committed to delivering innovative solutions that drive growth and impact.</p>
+    </section>
+    <section id="about">
+        <h2 class="section-title">About Us</h2>
+        <p>MARIONOVA PARTNERS LIMITED is a forward-thinking company focused on technology, sustainability, and community empowerment. Our team is dedicated to transforming ideas into impactful realities.</p>
+    </section>
+    <section id="services">
+        <h2 class="section-title">Services</h2>
+        <ul>
+            <li>Smart Urban Solutions</li>
+            <li>Digital Transformation Consulting</li>
+            <li>Community Empowerment Programs</li>
+        </ul>
+    </section>
+    <section id="team">
+        <h2>Meet Our Team</h2>
+        <div id="team-container"></div>
+    </section>
+    <section id="contact">
+<form action="contact_form_handler.php" method="POST" style="max-width:600px;margin:auto;padding:20px;border:1px solid #e67300;border-radius:8px;">
+    <h2 style="color:#cc5500;text-align:center;">Contact Us</h2>
+    <label for="name" style="color:#cc5500;">Name:</label><br>
+    <input type="text" id="name" name="name" required style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #e67300;border-radius:4px;"><br>
+    
+    <label for="email" style="color:#cc5500;">Email:</label><br>
+    <input type="text" id="subject" name="subject" required style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #e67300;border-radius:4px;"><br>
+    
+    <label for="message" style="color:#cc5500;">Message:</label><br>
+    <textarea id="message" name="message" rows="5" required style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #e67300;border-radius:4px;"></textarea><br>
+    
+    <button type="submit" style="background-color:#cc5500;color:white;padding:10px 20px;border:none;border-radius:4px;cursor:pointer;">Send Message</button>    <input type="email" id="email" name="email" required style="width:100%;padding:10px;margin-bottom:10px;border:1px solid #e67300;border-radius:4px;"><br>
+    
+    <label for="subject" style="color:#cc5500;">Subject:</label><br>
+
+</form>
+
+        <h2 class="section-title">Contact</h2>
+        <p>Email: info@marionova.com</p>
+        <p>Phone: +254 700 000 000</p>
+        <p>Address: Nairobi, Kenya</p>
+    </section>
+    <footer>
+        <p>&copy; 2024 MARIONOVA PARTNERS LIMITED. All rights reserved.</p>
+    </footer>
+    <script>
+        const teamMembers = [
+        {
+                name: "Kerubo Mercy",
+                title: "Operations Officer",
+                description: "Kerubo brings expertise in cybersecurity and banking operations, driving innovation and efficiency at Marionova."
+            },
+            {
+                name: "Victoria Kwamboka",
+                title: "Technical Lead",
+                description: "Victoria Kwamboka leads our tech development, ensuring seamless integration of smart systems across our services."
+            },
+            {
+                name: "Peter Sagini",
+                title: "Community Engagement Manager",
+                description: "Peter Sagini fosters strong community ties and oversees outreach programs that empower local populations."
+            }
+        ];
+
+        const teamContainer = document.getElementById("team-container");
+        teamMembers.forEach(member => {
+            const div = document.createElement("div");
+            div.className = "team-member";
+            div.innerHTML = `<h3>${member.name}</h3><h4>${member.title}</h4><p>${member.description}</p>`;
+            teamContainer.appendChild(div);
+        });
+
+        const navLinks = document.querySelectorAll(".nav-link");
+        const sections = document.querySelectorAll("section");
+
+        navLinks.forEach(link => {
+            link.addEventListener("click", function(e) {
+                e.preventDefault();
+                navLinks.forEach(l => l.classList.remove("active"));
+                this.classList.add("active");
+
+                const target = this.getAttribute("href").substring(1);
+                sections.forEach(section => {
+                    section.classList.remove("active");
+                    if (section.id === target) {
+                        section.classList.add("active");
+                    }
+                });
+            });
+        });
+    </script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    const sections = document.querySelectorAll("section");
+    const teamMembers = document.querySelectorAll(".team-member");
+
+    function showSection(id) {
+        sections.forEach(sec => {
+            sec.style.display = "none";
+            sec.classList.remove("visible");
+        });
+        const activeSection = document.getElementById(id);
+        if (activeSection) {
+            activeSection.style.display = "block";
+            activeSection.classList.add("fade-in", "visible");
+        }
+    }
+
+    function animateTeamMembers() {
+        teamMembers.forEach((member, index) => {
+            setTimeout(() => {
+                member.classList.add("visible");
+            }, index * 300);
+        });
+    }
+
+    const navLinks = document.querySelectorAll("nav a");
+    navLinks.forEach(link => {
+        link.addEventListener("click", function(e) {
+            e.preventDefault();
+            const targetId = this.getAttribute("href").substring(1);
+            showSection(targetId);
+            if (targetId === "team") {
+                animateTeamMembers();
+            }
+        });
+    });
+
+    // Show home section by default
+    showSection("home");
+});
+</script>
+
+</body>
+</html>
